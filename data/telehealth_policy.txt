@@ -1,0 +1,57 @@
+TELEHEALTH SERVICES POLICY
+Healthcare Organization - Patient Services Guide
+Version 2.1 | Updated January 2024
+
+SECTION 1: TELEHEALTH OVERVIEW
+Telehealth services allow patients to consult with licensed healthcare providers remotely via secure video or telephone platforms. Telehealth visits are available for non-emergency medical concerns, follow-up appointments, mental health consultations, and chronic disease management.
+
+SECTION 2: MEDICATION REFILLS VIA TELEHEALTH
+Patients may request medication refills through a telehealth appointment under the following conditions:
+- The patient has an existing prescription on file with the provider
+- The medication is not classified as a controlled substance (Schedule II-V)
+- The last in-person visit was within the past 12 months
+- The patient's condition is stable and does not require physical examination
+
+Controlled substances (e.g., opioids, benzodiazepines, stimulants) cannot be prescribed or refilled via telehealth in accordance with the Ryan Haight Act and DEA regulations.
+
+Procedure for Medication Refill Request:
+1. Schedule a telehealth appointment through the patient portal
+2. Log in 5 minutes before your scheduled time
+3. Inform the provider of the medication name, dosage, and pharmacy
+4. The provider will send the refill electronically to your preferred pharmacy within 24 hours
+
+SECTION 3: ELIGIBLE CONDITIONS FOR TELEHEALTH
+The following conditions are eligible for telehealth consultations:
+- Upper respiratory infections (cold, flu, sinusitis)
+- Urinary tract infections (UTI)
+- Allergies and skin rashes (non-emergency)
+- Mental health counseling (depression, anxiety)
+- Diabetes management and insulin adjustment
+- Hypertension monitoring
+- Post-surgical follow-ups
+- Chronic pain management (excluding Schedule II medications)
+
+SECTION 4: CONDITIONS REQUIRING IN-PERSON VISITS
+The following conditions REQUIRE an in-person visit and cannot be managed via telehealth:
+- Chest pain or suspected cardiac events → Call 911 immediately
+- Stroke symptoms (sudden numbness, confusion, speech difficulty) → Call 911
+- Severe abdominal pain
+- Physical trauma or injuries requiring examination
+- New patient consultations for certain specialties
+
+SECTION 5: PATIENT PRIVACY AND SECURITY
+All telehealth sessions are conducted over HIPAA-compliant encrypted platforms. Patient data is stored in accordance with HIPAA Privacy Rule and Security Rule requirements. Patients must verify their identity before each telehealth session.
+
+SECTION 6: INSURANCE AND BILLING
+Most major insurance providers cover telehealth visits at the same co-pay rate as in-person visits. Medicare covers telehealth for established patients. Medicaid coverage varies by state. Patients without insurance may access telehealth at a flat rate of $75 per visit.
+
+SECTION 7: APPOINTMENT SCHEDULING
+Telehealth appointments can be scheduled:
+- Through the patient portal at portal.healthcare.org
+- By calling the scheduling line: 1-800-555-HEALTH
+- Via the mobile app (iOS and Android)
+
+Same-day appointments are available Monday through Friday, 8 AM to 8 PM. Weekend slots are available 9 AM to 5 PM. Response time for portal requests is within 2 business hours.
+
+SECTION 8: EMERGENCY PROCEDURES
+In the event of a medical emergency, do not use telehealth services. Call 911 or go to the nearest emergency room immediately. Telehealth providers are not equipped to dispatch emergency services.

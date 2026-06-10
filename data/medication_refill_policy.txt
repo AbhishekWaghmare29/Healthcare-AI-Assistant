@@ -1,0 +1,97 @@
+MEDICATION REFILL POLICY
+Healthcare Organization - Pharmacy and Clinical Services
+Version 2.2 | Updated January 2024
+
+SECTION 1: OVERVIEW
+This policy governs the process for requesting, approving, and fulfilling prescription medication refills for all patients. All refill requests are subject to clinical review by a licensed provider before approval.
+
+SECTION 2: HOW TO REQUEST A MEDICATION REFILL
+
+Option A - Patient Portal (Preferred):
+- Log in at portal.healthcare.org
+- Navigate to "My Medications"
+- Select medication and click "Request Refill"
+- Allow 48-72 hours for processing
+- Approved refills sent electronically to your preferred pharmacy
+
+Option B - Mobile App:
+- Open the Healthcare Org app
+- Tap "Medications" > "Request Refill"
+
+Option C - By Phone:
+- Call your provider's office during business hours
+- Have medication name, dosage, and pharmacy information ready
+
+Option D - Pharmacy-Initiated Refill:
+- Your pharmacy may contact us directly for refill authorization
+- Allow 2-3 business days for response
+
+SECTION 3: REFILL ELIGIBILITY CRITERIA
+A refill will be approved when:
+- The patient has an active, unexpired prescription on file
+- The medication is appropriate for continued use (condition is stable)
+- The last refill date indicates compliance (not refilling too early)
+- For chronic medications: patient must have had a visit within the past 12 months
+- No conflicting new diagnoses or lab results that would indicate a change in treatment
+
+Early refills (more than 7 days before the refill date) are generally not approved unless:
+- Patient is traveling out of state or internationally
+- Patient has documented compliance issues requiring supply adjustment
+- Insurance plan requires 90-day fills
+
+SECTION 4: CONTROLLED SUBSTANCES POLICY
+Controlled substances (DEA Schedule II-V) are subject to strict regulations:
+
+Schedule II (e.g., oxycodone, Adderall, fentanyl):
+- Cannot be refilled; a new prescription is required for each fill
+- Prescription must be submitted within 90 days of issue date
+- Electronic prescriptions required in most states
+- No telehealth prescribing for Schedule II substances
+
+Schedule III-V (e.g., codeine combinations, benzodiazepines, tramadol):
+- May be refilled up to 5 times within 6 months of original prescription date
+- Cannot be refilled via telehealth
+- Provider may require in-person evaluation before refill
+
+Patients on controlled substances must:
+- Sign a controlled substance agreement
+- Submit to random urine drug screening if requested
+- Not obtain controlled substances from multiple providers
+
+SECTION 5: MEDICATIONS REQUIRING MONITORING
+Certain medications require lab work or clinical evaluation before refill:
+
+Blood thinners (warfarin, Xarelto): INR or renal function labs required
+Diabetes medications (metformin, insulin): HbA1c within last 3 months required
+Thyroid medications (levothyroxine): TSH level within last 6 months required
+Cholesterol medications (statins): Lipid panel within last 12 months required
+Blood pressure medications: Blood pressure reading within last 3 months required
+
+Refills for these medications may be delayed if required lab results are not on file.
+
+SECTION 6: SPECIALTY MEDICATIONS
+Specialty medications (biologics, chemotherapy agents, immunosuppressants) require:
+- Specialty pharmacy coordination
+- Prior authorization from insurance (renewed annually)
+- Regular lab monitoring per clinical protocol
+- Contact the specialty pharmacy team: 1-800-555-SPEC
+
+SECTION 7: WHAT TO DO IF REFILL IS DENIED
+If your refill request is denied, you will be notified by:
+- Patient portal message
+- Phone call from your provider's office
+
+Common reasons for denial:
+- Prescription expired (requires new visit)
+- Missing lab work
+- Safety concern identified
+- Insurance prior authorization required
+
+To appeal a denial: Contact your provider's office directly or call 1-800-555-HEALTH.
+
+SECTION 8: EMERGENCY MEDICATION SUPPLY
+If you run out of medication and cannot reach your provider:
+- Contact the after-hours nurse line: 1-800-555-NURSE
+- Emergency bridge supply (3-7 days) may be authorized for non-controlled medications
+- Go to urgent care for same-day evaluation if clinically necessary
+- Emergency departments can provide short-term medication supplies in true emergencies

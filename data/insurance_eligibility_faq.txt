@@ -1,0 +1,104 @@
+INSURANCE ELIGIBILITY FAQ
+Healthcare Organization - Billing and Insurance Department
+Version 1.8 | Updated January 2024
+
+SECTION 1: ACCEPTED INSURANCE PLANS
+We accept the following insurance types:
+- Medicare (Parts A, B, and C/Advantage)
+- Medicaid (all state programs)
+- Blue Cross Blue Shield (all plans)
+- Aetna
+- Cigna
+- UnitedHealthcare
+- Humana
+- Molina Healthcare
+- Oscar Health
+- Most PPO and HMO plans
+
+For a complete and up-to-date list, visit portal.healthcare.org/insurance or call 1-800-555-BILL.
+
+SECTION 2: HOW TO VERIFY YOUR INSURANCE ELIGIBILITY
+Before your appointment, patients are encouraged to verify coverage:
+
+Option A - Self-service:
+- Log in to portal.healthcare.org
+- Go to "My Insurance" section
+- Click "Verify Eligibility"
+- Results shown within 24-48 hours
+
+Option B - Call us:
+- Billing department: 1-800-555-BILL
+- Monday to Friday, 8 AM to 5 PM
+
+Option C - Contact your insurer directly:
+- Use the member services number on the back of your insurance card
+
+SECTION 3: UNDERSTANDING YOUR BENEFITS
+
+Deductible:
+- The amount you pay out-of-pocket before insurance begins to pay
+- Deductibles reset every January 1st for most plans
+- Example: If your deductible is $1,000, you pay the first $1,000 of covered services
+
+Co-pay:
+- A fixed amount you pay for each visit (e.g., $20 per primary care visit, $50 per specialist)
+- Due at time of service
+- Does not always count toward your deductible
+
+Co-insurance:
+- Your share of costs after meeting your deductible (e.g., you pay 20%, insurance pays 80%)
+
+Out-of-Pocket Maximum:
+- The most you will pay in a plan year
+- After reaching this limit, insurance covers 100% of covered services
+
+SECTION 4: PRIOR AUTHORIZATION
+Certain procedures, medications, and referrals require prior authorization from your insurance:
+
+Commonly required authorizations:
+- Elective surgeries
+- Advanced imaging (MRI, CT scans)
+- Specialist referrals (some HMO plans)
+- Branded prescription medications
+- Durable medical equipment
+
+How to obtain prior authorization:
+- Our billing team initiates authorizations on your behalf
+- Allow 3-5 business days for standard requests
+- Urgent requests processed within 24-48 hours
+- You will be notified by phone and through the patient portal
+
+SECTION 5: UNINSURED AND UNDERINSURED PATIENTS
+Financial assistance options:
+- Sliding scale fees based on household income
+- Payment plans available (0% interest for 12 months)
+- Healthcare Assistance Fund for qualifying patients
+- Application available at billing office or portal.healthcare.org/financial-assistance
+
+Contact our Patient Financial Advocate: 1-800-555-HELP
+
+SECTION 6: CLAIMS AND BILLING
+After your visit:
+- An Explanation of Benefits (EOB) will be sent by your insurer
+- Our billing statement will arrive within 30 days
+- Itemized bills available upon request
+
+To dispute a claim or billing error:
+- Call billing: 1-800-555-BILL
+- Submit dispute in writing to: billing@healthcare.org
+- Claims disputes must be filed within 180 days of service
+
+SECTION 7: MEDICARE SPECIFIC INFORMATION
+Medicare Part A: Covers inpatient hospital stays, skilled nursing, hospice
+Medicare Part B: Covers outpatient services, doctor visits, preventive care
+Medicare Advantage (Part C): May include additional benefits; coverage varies by plan
+Medicare Part D: Prescription drug coverage; formulary varies by plan
+
+Annual Wellness Visit: Covered 100% under Medicare Part B once per year
+Preventive screenings: Many covered at no cost under Medicare (mammograms, colonoscopy, flu shots)
+
+SECTION 8: REFERRALS
+HMO plans typically require a referral from your primary care physician to see a specialist.
+PPO plans generally do not require referrals.
+To request a referral: Contact your primary care provider's office or use the patient portal.
+Referrals are typically valid for 90 days and may be renewed.

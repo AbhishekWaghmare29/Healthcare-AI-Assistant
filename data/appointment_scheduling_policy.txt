@@ -1,0 +1,88 @@
+APPOINTMENT SCHEDULING POLICY
+Healthcare Organization - Patient Access Services
+Version 2.4 | Updated January 2024
+
+SECTION 1: OVERVIEW
+This policy outlines the procedures for scheduling, modifying, and cancelling appointments across all departments including General Practice, Cardiology, Neurology, Orthopedics, and Dermatology.
+
+SECTION 2: HOW TO SCHEDULE AN APPOINTMENT
+Patients may schedule appointments through the following channels:
+
+Online (Preferred):
+- Patient portal: portal.healthcare.org
+- Available 24/7
+- Confirmation sent via email and SMS
+
+By Phone:
+- General scheduling: 1-800-555-HEALTH
+- Monday to Friday, 7 AM to 7 PM
+- Saturday, 8 AM to 2 PM
+
+Mobile App:
+- Available on iOS and Android
+- Search "Healthcare Org" in the App Store or Google Play
+
+Walk-in:
+- Limited availability for urgent care only
+- Not available for specialist appointments
+
+SECTION 3: APPOINTMENT TYPES AND AVAILABILITY
+
+New Patient Appointments:
+- Must be scheduled at least 3 business days in advance
+- Require insurance verification and medical history forms
+- Duration: 45-60 minutes
+
+Follow-up Appointments:
+- Can be scheduled 1-2 business days in advance
+- Duration: 15-30 minutes
+
+Urgent Care Appointments:
+- Same-day availability Monday to Friday, 8 AM to 6 PM
+- Walk-in available at urgent care centers
+
+Specialist Appointments by Department:
+- Cardiology: Available Monday, Wednesday, Friday
+  Slots: 9:00 AM, 10:00 AM, 11:30 AM, 2:00 PM, 3:00 PM
+- Neurology: Available Tuesday, Thursday
+  Slots: 9:00 AM, 10:30 AM, 1:00 PM, 2:30 PM, 4:00 PM
+- Orthopedics: Available Monday through Friday
+  Slots: 8:30 AM, 10:00 AM, 12:00 PM, 2:00 PM, 3:30 PM
+- Dermatology: Available Tuesday, Wednesday, Friday
+  Slots: 9:30 AM, 11:00 AM, 1:30 PM, 3:00 PM
+- General Practice: Available Monday through Friday
+  Slots: 8:00 AM, 9:30 AM, 11:00 AM, 1:00 PM, 2:30 PM, 4:00 PM
+
+SECTION 4: CANCELLATION AND RESCHEDULING POLICY
+Cancellation requirements:
+- Cancel at least 24 hours before your appointment to avoid a no-show fee
+- No-show fee: $25 for general appointments, $50 for specialist appointments
+- Patients with 3 or more no-shows may require a deposit to book future appointments
+
+How to cancel or reschedule:
+- Online via patient portal (self-service, available 24/7)
+- Call 1-800-555-HEALTH during business hours
+- Via the mobile app
+
+SECTION 5: WHAT TO BRING TO YOUR APPOINTMENT
+- Government-issued photo ID
+- Insurance card(s)
+- List of current medications (name, dosage, frequency)
+- Referral form if required by your insurance
+- Any relevant medical records or imaging results
+
+SECTION 6: INSURANCE AND CO-PAYS
+- Co-pays are due at time of service
+- We accept most major insurance plans including Medicare and Medicaid
+- A list of accepted insurance plans is available at portal.healthcare.org/insurance
+- Uninsured patients may qualify for sliding-scale fees; contact billing at 1-800-555-BILL
+
+SECTION 7: TELEHEALTH APPOINTMENTS
+Telehealth appointments are available for eligible conditions. See Telehealth Services Policy for full details.
+- Telehealth scheduling follows the same process as in-person scheduling
+- You will receive a secure video link 1 hour before your appointment
+
+SECTION 8: PEDIATRIC APPOINTMENTS
+- Parent or legal guardian must be present for all patients under 18
+- Bring immunization records to all pediatric wellness visits
+- School physicals available in July and August; book early as slots fill quickly

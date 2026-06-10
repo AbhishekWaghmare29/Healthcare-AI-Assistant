@@ -1,0 +1,108 @@
+HIPAA PRIVACY AND SECURITY GUIDELINES
+Healthcare Organization - Compliance Department
+Version 4.1 | Updated January 2024
+
+SECTION 1: OVERVIEW OF HIPAA
+The Health Insurance Portability and Accountability Act (HIPAA) establishes national standards to protect patients' medical records and other personal health information (PHI). Our organization is fully compliant with:
+- HIPAA Privacy Rule (45 CFR Part 164, Subparts A and E)
+- HIPAA Security Rule (45 CFR Part 164, Subparts A and C)
+- HITECH Act requirements
+- State-specific health privacy laws
+
+SECTION 2: WHAT IS PROTECTED HEALTH INFORMATION (PHI)
+PHI includes any individually identifiable health information, including:
+- Name, address, date of birth, Social Security number
+- Medical record numbers, account numbers
+- Diagnoses, treatment history, lab results, prescriptions
+- Payment and billing information
+- Photographs or images that could identify a patient
+- Any information that could reasonably identify a patient
+
+Electronic PHI (ePHI) includes the above when stored, processed, or transmitted electronically.
+
+SECTION 3: PATIENT RIGHTS UNDER HIPAA
+
+Right to Access:
+- Patients may request a copy of their medical records
+- We must provide records within 30 days (one 30-day extension permitted)
+- Fee for copies: $0.25 per page or actual labor costs (capped per state law)
+- Request via patient portal or in writing to records@healthcare.org
+
+Right to Amend:
+- Patients may request corrections to inaccurate or incomplete records
+- Submit request in writing with reason for amendment
+- We will respond within 60 days
+
+Right to an Accounting of Disclosures:
+- Patients may request a list of disclosures of their PHI for the past 6 years
+- Excludes treatment, payment, and operations disclosures
+
+Right to Restrict Disclosures:
+- Patients may request restrictions on how PHI is used or disclosed
+- We must honor requests to restrict disclosure to health plans when the patient pays out-of-pocket in full
+
+Right to Confidential Communications:
+- Patients may request communications via a specific method or location (e.g., call cell phone only, not home phone)
+
+Right to File a Complaint:
+- File with our Privacy Officer: privacy@healthcare.org or 1-800-555-PRIV
+- File with U.S. Department of Health and Human Services (HHS): www.hhs.gov/ocr
+
+SECTION 4: PERMITTED USES AND DISCLOSURES
+We may use and disclose PHI without patient authorization for:
+- Treatment: Sharing information with other providers involved in your care
+- Payment: Submitting claims to insurance companies
+- Healthcare Operations: Quality improvement, staff training, audits
+
+We may also disclose PHI without authorization for:
+- Public health reporting (communicable disease reporting)
+- Court orders or legal proceedings
+- Law enforcement as required by law
+- Serious threats to health or safety
+
+SECTION 5: DISCLOSURES REQUIRING AUTHORIZATION
+The following disclosures require written patient authorization:
+- Marketing purposes
+- Sale of PHI
+- Psychotherapy notes
+- Use of PHI for research not covered by a waiver
+- Disclosures to employers
+- Most disclosures to family or friends (unless patient is incapacitated)
+
+SECTION 6: SECURITY SAFEGUARDS
+We implement the following to protect ePHI:
+
+Administrative Safeguards:
+- Staff HIPAA training required annually
+- Role-based access controls
+- Workforce sanctions policy for violations
+
+Physical Safeguards:
+- Locked medical record storage
+- Secure workstation policies
+- Visitor access controls
+
+Technical Safeguards:
+- 256-bit AES encryption for stored data
+- TLS 1.3 encryption for data in transit
+- Multi-factor authentication for all systems
+- Automatic session timeouts after 15 minutes of inactivity
+- Audit logs of all PHI access
+
+SECTION 7: BREACH NOTIFICATION
+In the event of a suspected breach of PHI:
+
+Patient notification:
+- Written notification within 60 days of breach discovery
+- Notification includes: description of breach, types of PHI involved, steps patients should take, actions we are taking
+
+HHS notification:
+- Breaches affecting 500+ individuals: notify HHS within 60 days
+- Breaches affecting fewer than 500 individuals: annual log submitted to HHS
+
+SECTION 8: TELEHEALTH PRIVACY
+All telehealth sessions are conducted over HIPAA-compliant encrypted platforms.
+Patients must verify identity before each telehealth session.
+Screen recordings of telehealth sessions are prohibited.
+Do not use public Wi-Fi for telehealth sessions.
+Ensure private location before starting telehealth visit.

@@ -1,0 +1,39 @@
+
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - healthcare_net
+    restart: unless-stopped
+    # Pull mistral on first boot
+    entrypoint: ["/bin/sh", "-c", "ollama serve & sleep 5 && ollama pull mistral && wait"]
+
+  api:
+    build: .
+    container_name: healthcare_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./vector_store:/app/vector_store
+    env_file: .env
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+    depends_on:
+      - ollama
+    networks:
+      - healthcare_net
+    restart: unless-stopped
+
+volumes:
+  ollama_data:
+
+networks:
+  healthcare_net:
+    driver: bridge
